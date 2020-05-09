@@ -1,0 +1,1 @@
+This wiki documents the steps necessary for developing and deploying the lein-polylith plugin. You can find the different sections in the menu on the right side of this page.
