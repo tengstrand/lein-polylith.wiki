@@ -1,7 +1,8 @@
 lein-polylith plugin uses CircleCI to test and deploy the project. In order to release a new version, make sure you have the following requirements are met on the master branch.
 
-1. `project.clj` file has the correct (new) version on top of the file
-2. Search project for the references to the old version and update those versions to new one. At the moment, the following files refers to the version of the plugin:
+1. `project.clj` file has the correct (new) version on top of the file.
+2. Set current date in `src/leiningen/polylith/version.clj`.
+3. Search project for the references to the old version and update those versions to new one. At the moment, the following files refers to the version of the plugin:
   - `readme.md`
   - `project.clj`
   - `src/leiningen/polylith/version.clj`
